@@ -1,0 +1,17 @@
+{
+  "LP_Start": 8000,
+  "Starthand": 5,
+  "Karten_pro_Zug": 1,
+  "Min_Deck": 40,
+  "Max_Deck": 60,
+  "Max_Kopien_pro_Karte": 3,
+  "Extra_Deck_Max": 15,
+  "Monsterfelder": 5,
+  "Zauber_Fallen_Felder": 5,
+  "Tribute_Level_5_6": 1,
+  "Tribute_Level_7_plus": 2,
+  "Verbotene_Karten": [],
+  "Limitierte_Karten": [],
+  "Semi_Limitierte_Karten": [],
+  "Hausregeln": ""
+}

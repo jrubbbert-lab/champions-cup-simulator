@@ -1,0 +1,29 @@
+[
+  {
+    "Name": "Der Hepder",
+    "Kartenkategorie": "Monster",
+    "Untertyp": "Effekt",
+    "Effekt": "Wenn diese Karte normal beschworen wird: Ziehe 1 Karte.",
+    "ATK": 1800,
+    "VER": 1000,
+    "Stufe": 4
+  },
+  {
+    "Name": "Hitze",
+    "Kartenkategorie": "Zauber",
+    "Untertyp": "Normal",
+    "Effekt": "Alle Wassermonster auf dem Spielfeld erhalten -500 ATK.",
+    "ATK": 0,
+    "VER": 0,
+    "Stufe": 0
+  },
+  {
+    "Name": "Zauber der Erneuerung",
+    "Kartenkategorie": "Zauber",
+    "Untertyp": "Normal",
+    "Effekt": "Ziehe 2 Karten, dann lege 1 Karte aus deiner Hand ab.",
+    "ATK": 0,
+    "VER": 0,
+    "Stufe": 0
+  }
+]
