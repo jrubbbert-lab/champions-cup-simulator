@@ -48,8 +48,15 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # ---- Paths & defaults --------------------------------------------------------
-DATA_DIR = Path(__file__).parent / "data"
-DATA_DIR.mkdir(exist_ok=True)
+# Flexible: nutzt data/ Unterordner falls vorhanden, sonst Hauptordner (z.B. Streamlit Cloud)
+_ROOT = Path(__file__).parent
+_SUB  = _ROOT / "data"
+DATA_DIR = _SUB if _SUB.exists() else _ROOT
+try:
+    DATA_DIR.mkdir(exist_ok=True)
+except Exception:
+    pass  # read-only filesystem (Streamlit Cloud) – kein Problem
+
 CARDS_FILE = DATA_DIR / "cards.json"
 RULES_FILE = DATA_DIR / "rules.json"
 DECKS_FILE = DATA_DIR / "decks.json"
